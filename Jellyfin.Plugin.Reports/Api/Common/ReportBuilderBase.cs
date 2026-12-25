@@ -146,7 +146,7 @@ namespace Jellyfin.Plugin.Reports.Api.Common
         protected MediaSourceInfo GetMediaSourceInfo(BaseItem item)
         {
             if (item is IHasMediaSources mediaSource)
-                return mediaSource.GetMediaSources(false).FirstOrDefault(n => n.Type == MediaSourceType.Default);
+                return mediaSource.GetMediaSources().FirstOrDefault(n => n.Type == MediaSourceType.Default);
 
             return null;
         }
